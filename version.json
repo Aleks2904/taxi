@@ -1,6 +1,6 @@
 {
-    "versionCode":  55,
-    "versionName":  "1.54",
-    "apkFile":  "FastReply-1.54.apk",
+    "versionCode":  56,
+    "versionName":  "1.55",
+    "apkFile":  "FastReply-1.55.apk",
     "notes":  "Исправлена ложная отправка: текст сообщения из списка переписки («Ответ себе …») больше не считается плашкой ответа.\nУзлы внутри списка сообщений (messages_list/recycler) полностью исключены из проверки."
 }
